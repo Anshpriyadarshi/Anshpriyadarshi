@@ -26,18 +26,18 @@ Drivers can find a space, reserve it and get a parking pass. Staff can manage ar
 
 ## Skills and tools
 
-| Area | Technologies |
-| --- | --- |
-| Languages | JavaScript, Python, Java |
-| Frontend | HTML5, CSS3, GSAP, Anime.js |
-| Backend | Node.js |
-| Design and development | Figma, VS Code, Git, GitHub, Claude Code, OpenAI Codex |
-| Environment and deployment | Linux, Docker, Vercel, Render |
+**Languages and web development**
+
+<img src="./assets/skills/javascript.svg" width="94" height="80" alt="JavaScript" title="JavaScript"> <img src="./assets/skills/python.svg" width="94" height="80" alt="Python" title="Python"> <img src="./assets/skills/java.svg" width="94" height="80" alt="Java" title="Java"> <img src="./assets/skills/html5.svg" width="94" height="80" alt="HTML5" title="HTML5"> <img src="./assets/skills/css3.svg" width="94" height="80" alt="CSS3" title="CSS3"> <img src="./assets/skills/nodejs.svg" width="94" height="80" alt="Node.js" title="Node.js">
+
+**Design, animation and coding tools**
+
+<img src="./assets/skills/figma.svg" width="94" height="80" alt="Figma" title="Figma"> <img src="./assets/skills/gsap.svg" width="94" height="80" alt="GSAP" title="GSAP"> <img src="./assets/skills/animejs.svg" width="94" height="80" alt="Anime.js" title="Anime.js"> <img src="./assets/skills/vscode.svg" width="94" height="80" alt="VS Code" title="VS Code"> <img src="./assets/skills/claude-code.svg" width="94" height="80" alt="Claude Code" title="Claude Code"> <img src="./assets/skills/codex.svg" width="94" height="80" alt="OpenAI Codex" title="OpenAI Codex">
+
+**Version control and deployment**
+
+<img src="./assets/skills/git.svg" width="94" height="80" alt="Git" title="Git"> <img src="./assets/skills/github.svg" width="94" height="80" alt="GitHub" title="GitHub"> <img src="./assets/skills/linux.svg" width="94" height="80" alt="Linux" title="Linux"> <img src="./assets/skills/docker.svg" width="94" height="80" alt="Docker" title="Docker"> <img src="./assets/skills/vercel.svg" width="94" height="80" alt="Vercel" title="Vercel"> <img src="./assets/skills/render.svg" width="94" height="80" alt="Render" title="Render">
 
 ## GitHub activity
 
 [![Total public commits, current commit streak and daily activity over the last 14 days in India time](./daily-commits.svg)](https://github.com/search?q=author%3AAnshpriyadarshi+is%3Apublic&type=commits&s=author-date&o=desc)
-
-## LeetCode
-
-[![Ansh Priyadarshi’s LeetCode statistics and total problems solved](https://leetcard.jacoblin.cool/Anshpriyadarshi?font=Inter)](https://leetcode.com/u/Anshpriyadarshi/)
