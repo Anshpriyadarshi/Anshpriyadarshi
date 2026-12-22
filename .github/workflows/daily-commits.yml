@@ -1,0 +1,35 @@
+name: Refresh daily commit chart
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/commits.py'
+      - '.github/workflows/daily-commits.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commit-chart
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count public commits by date in India
+        run: python3 .github/commits.py
+      - name: Save the chart only if it changed
+        run: |
+          git add -- daily-commits.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh daily commit chart" -- daily-commits.svg
+          git push origin HEAD:main

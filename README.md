@@ -24,10 +24,6 @@ I helped design the onboarding flow, the journey tracker and the monitoring dash
 
 Drivers can find a space, reserve it and get a parking pass. Staff can manage arrivals and departures. This Odoo demo simulates payments and gate operations.
 
-### [VYBE](https://github.com/Anshpriyadarshi/PixelRush-Team_Hackthanos_SU) · Campus events
-
-A responsive interface for discovering campus hackathons, workshops and festivals. The landing page highlights a featured event and uses a CSS toggle to switch between light and dark themes.
-
 ## Skills and tools
 
 | Area | Technologies |
@@ -37,6 +33,10 @@ A responsive interface for discovering campus hackathons, workshops and festival
 | Backend | Node.js |
 | Design and development | Figma, VS Code, Git, GitHub, Claude Code, OpenAI Codex |
 | Environment and deployment | Linux, Docker, Vercel, Render |
+
+## GitHub activity
+
+[![Total public commits, current commit streak and daily activity over the last 14 days in India time](./daily-commits.svg)](https://github.com/search?q=author%3AAnshpriyadarshi+is%3Apublic&type=commits&s=author-date&o=desc)
 
 ## LeetCode
 
