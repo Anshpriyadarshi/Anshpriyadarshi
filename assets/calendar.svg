@@ -1,595 +1,221 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 328" role="img"><title>460 GitHub contributions · 2 Aug – 22 Dec 2026</title>
-<defs><linearGradient id="bg" x2="1" y2="0.55"><stop stop-color="#251b39"/><stop offset="1" stop-color="#41213b"/></linearGradient>
-<linearGradient id="light"><stop stop-color="#ff815f" stop-opacity=".04"/><stop offset=".55" stop-color="#ffac7b"/><stop offset="1" stop-color="#ff815f" stop-opacity=".04"/></linearGradient></defs>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#fff4e9} .s{fill:#efc7c9;font-size:15px} .base{stroke:#27172f;stroke-width:.45}
-@keyframes up{from{transform:scaleY(.54)}to{transform:scaleY(1)}}
-@media(prefers-reduced-motion:no-preference){.column{animation:up .66s ease-out backwards}}
-</style><rect width="900" height="328" rx="18" fill="url(#bg)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 547" role="img">
+<title>460 GitHub contributions · 2 Aug – 22 Dec 2026</title>
+<desc>21 weeks of daily contributions. Taller columns represent more contributions.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".75"><stop stop-color="#211932"/><stop offset="1" stop-color="#42203b"/></linearGradient>
+<radialGradient id="sky" cx=".15" cy=".32" r=".8"><stop stop-color="#f16346" stop-opacity=".31"/><stop offset=".52" stop-color="#a44069" stop-opacity=".13"/><stop offset="1" stop-color="#301f3b" stop-opacity="0"/></radialGradient>
+<linearGradient id="light"><stop stop-color="#ff815f" stop-opacity=".04"/><stop offset=".55" stop-color="#ffac7b"/><stop offset="1" stop-color="#ff815f" stop-opacity=".04"/></linearGradient>
+<filter id="blur" x="-.3" y="-.5" width="1.6" height="2"><feGaussianBlur stdDeviation="15"/></filter>
+<style>
+text{font-family:Inter,Arial,sans-serif;fill:#fff4e9}.s{fill:#f2cbd1;font-size:15px}
+.orbit{transform:rotate(-28deg)}@keyframes orbit{0%{transform:rotate(-18.0deg)}10%{transform:rotate(-18.44deg)}20%{transform:rotate(-19.719deg)}30%{transform:rotate(-21.71deg)}40%{transform:rotate(-24.219deg)}50%{transform:rotate(-27.0deg)}60%{transform:rotate(-29.781deg)}70%{transform:rotate(-32.29deg)}80%{transform:rotate(-34.281deg)}90%{transform:rotate(-35.56deg)}100%{transform:rotate(-36.0deg)}}
+@media(prefers-reduced-motion:no-preference){.orbit{animation:orbit 9s linear -4.8s infinite alternate}}
+.front{transform:matrix(1,0,-0.869392,1.635088,0,0)}@keyframes front{0%{transform:matrix(1,0,-0.572254,1.761216,0,0)}10%{transform:matrix(1,0,-0.585762,1.756769,0,0)}20%{transform:matrix(1,0,-0.624829,1.743257,0,0)}30%{transform:matrix(1,0,-0.685017,1.720496,0,0)}40%{transform:matrix(1,0,-0.759677,1.688860,0,0)}50%{transform:matrix(1,0,-0.840723,1.650012,0,0)}60%{transform:matrix(1,0,-0.919789,1.607278,0,0)}70%{transform:matrix(1,0,-0.989268,1.565472,0,0)}80%{transform:matrix(1,0,-1.043059,1.530158,0,0)}90%{transform:matrix(1,0,-1.076954,1.506494,0,0)}100%{transform:matrix(1,0,-1.088491,1.498180,0,0)}}
+@media(prefers-reduced-motion:no-preference){.front{animation:front 9s linear -4.8s infinite alternate}}
+.side{transform:matrix(0,1,-0.869392,1.635088,0,0)}@keyframes side{0%{transform:matrix(0,1,-0.572254,1.761216,0,0)}10%{transform:matrix(0,1,-0.585762,1.756769,0,0)}20%{transform:matrix(0,1,-0.624829,1.743257,0,0)}30%{transform:matrix(0,1,-0.685017,1.720496,0,0)}40%{transform:matrix(0,1,-0.759677,1.688860,0,0)}50%{transform:matrix(0,1,-0.840723,1.650012,0,0)}60%{transform:matrix(0,1,-0.919789,1.607278,0,0)}70%{transform:matrix(0,1,-0.989268,1.565472,0,0)}80%{transform:matrix(0,1,-1.043059,1.530158,0,0)}90%{transform:matrix(0,1,-1.076954,1.506494,0,0)}100%{transform:matrix(0,1,-1.088491,1.498180,0,0)}}
+@media(prefers-reduced-motion:no-preference){.side{animation:side 9s linear -4.8s infinite alternate}}
+.roof{transform:translate(calc(var(--h) * 0.869392),calc(var(--h) * -1.635088))}@keyframes roof{0%{transform:translate(calc(var(--h) * 0.572254),calc(var(--h) * -1.761216))}10%{transform:translate(calc(var(--h) * 0.585762),calc(var(--h) * -1.756769))}20%{transform:translate(calc(var(--h) * 0.624829),calc(var(--h) * -1.743257))}30%{transform:translate(calc(var(--h) * 0.685017),calc(var(--h) * -1.720496))}40%{transform:translate(calc(var(--h) * 0.759677),calc(var(--h) * -1.688860))}50%{transform:translate(calc(var(--h) * 0.840723),calc(var(--h) * -1.650012))}60%{transform:translate(calc(var(--h) * 0.919789),calc(var(--h) * -1.607278))}70%{transform:translate(calc(var(--h) * 0.989268),calc(var(--h) * -1.565472))}80%{transform:translate(calc(var(--h) * 1.043059),calc(var(--h) * -1.530158))}90%{transform:translate(calc(var(--h) * 1.076954),calc(var(--h) * -1.506494))}100%{transform:translate(calc(var(--h) * 1.088491),calc(var(--h) * -1.498180))}}
+@media(prefers-reduced-motion:no-preference){.roof{animation:roof 9s linear -4.8s infinite alternate}}
+.label{transform:rotate(28deg) scaleY(1.851852)}@keyframes label{0%{transform:rotate(18.0deg) scaleY(1.851852)}10%{transform:rotate(18.44deg) scaleY(1.851852)}20%{transform:rotate(19.719deg) scaleY(1.851852)}30%{transform:rotate(21.71deg) scaleY(1.851852)}40%{transform:rotate(24.219deg) scaleY(1.851852)}50%{transform:rotate(27.0deg) scaleY(1.851852)}60%{transform:rotate(29.781deg) scaleY(1.851852)}70%{transform:rotate(32.29deg) scaleY(1.851852)}80%{transform:rotate(34.281deg) scaleY(1.851852)}90%{transform:rotate(35.56deg) scaleY(1.851852)}100%{transform:rotate(36.0deg) scaleY(1.851852)}}
+@media(prefers-reduced-motion:no-preference){.label{animation:label 9s linear -4.8s infinite alternate}}
+</style>
+<linearGradient id="t0" x2="0" y2="1"><stop stop-color="#694469"/><stop offset="1" stop-color="#4c3259"/></linearGradient>
+<linearGradient id="f0" x2="0" y2="1"><stop stop-color="#412545"/><stop offset="1" stop-color="#281933"/></linearGradient>
+<linearGradient id="s0" x2="0" y2="1"><stop stop-color="#39213d"/><stop offset="1" stop-color="#241529"/></linearGradient>
+<linearGradient id="t1" x2="0" y2="1"><stop stop-color="#ce94dd"/><stop offset="1" stop-color="#a96fb9"/></linearGradient>
+<linearGradient id="f1" x2="0" y2="1"><stop stop-color="#a2579b"/><stop offset="1" stop-color="#5b306b"/></linearGradient>
+<linearGradient id="s1" x2="0" y2="1"><stop stop-color="#773e84"/><stop offset="1" stop-color="#40244e"/></linearGradient>
+<linearGradient id="t2" x2="0" y2="1"><stop stop-color="#ffadb0"/><stop offset="1" stop-color="#f27592"/></linearGradient>
+<linearGradient id="f2" x2="0" y2="1"><stop stop-color="#f46c88"/><stop offset="1" stop-color="#973960"/></linearGradient>
+<linearGradient id="s2" x2="0" y2="1"><stop stop-color="#bd476a"/><stop offset="1" stop-color="#632652"/></linearGradient>
+<linearGradient id="t3" x2="0" y2="1"><stop stop-color="#ffda98"/><stop offset="1" stop-color="#ff955d"/></linearGradient>
+<linearGradient id="f3" x2="0" y2="1"><stop stop-color="#ff9150"/><stop offset="1" stop-color="#d84343"/></linearGradient>
+<linearGradient id="s3" x2="0" y2="1"><stop stop-color="#fa5d43"/><stop offset="1" stop-color="#872c4b"/></linearGradient>
+<linearGradient id="t4" x2="0" y2="1"><stop stop-color="#ffffde"/><stop offset="1" stop-color="#ffde83"/></linearGradient>
+<linearGradient id="f4" x2="0" y2="1"><stop stop-color="#ffdf75"/><stop offset="1" stop-color="#ff7939"/></linearGradient>
+<linearGradient id="s4" x2="0" y2="1"><stop stop-color="#ffa336"/><stop offset="1" stop-color="#cb4d2c"/></linearGradient>
+<g id="day0-5"><g style="--h:5px"><g class="side"><path fill="url(#s0)" d="M0 0h31v-5H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f0)" d="M0 0h31v-5H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-5"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t0)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day1-18"><g style="--h:18px"><g class="side"><path fill="url(#s1)" d="M0 0h31v-18H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f1)" d="M0 0h31v-18H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-18"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t1)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day1-25"><g style="--h:25px"><g class="side"><path fill="url(#s1)" d="M0 0h31v-25H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f1)" d="M0 0h31v-25H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-25"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t1)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day1-30"><g style="--h:30px"><g class="side"><path fill="url(#s1)" d="M0 0h31v-30H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f1)" d="M0 0h31v-30H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-30"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t1)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day1-36"><g style="--h:36px"><g class="side"><path fill="url(#s1)" d="M0 0h31v-36H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f1)" d="M0 0h31v-36H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-36"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t1)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day2-40"><g style="--h:40px"><g class="side"><path fill="url(#s2)" d="M0 0h31v-40H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f2)" d="M0 0h31v-40H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-40"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t2)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day2-44"><g style="--h:44px"><g class="side"><path fill="url(#s2)" d="M0 0h31v-44H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f2)" d="M0 0h31v-44H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-44"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t2)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day2-48"><g style="--h:48px"><g class="side"><path fill="url(#s2)" d="M0 0h31v-48H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f2)" d="M0 0h31v-48H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-48"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t2)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day2-52"><g style="--h:52px"><g class="side"><path fill="url(#s2)" d="M0 0h31v-52H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f2)" d="M0 0h31v-52H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-52"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t2)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day2-56"><g style="--h:56px"><g class="side"><path fill="url(#s2)" d="M0 0h31v-56H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f2)" d="M0 0h31v-56H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-56"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t2)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day3-66"><g style="--h:66px"><g class="side"><path fill="url(#s3)" d="M0 0h31v-66H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f3)" d="M0 0h31v-66H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-66"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t3)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day3-72"><g style="--h:72px"><g class="side"><path fill="url(#s3)" d="M0 0h31v-72H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f3)" d="M0 0h31v-72H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-72"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t3)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day4-75"><g style="--h:75px"><g class="side"><path fill="url(#s4)" d="M0 0h31v-75H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f4)" d="M0 0h31v-75H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-75"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t4)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day4-81"><g style="--h:81px"><g class="side"><path fill="url(#s4)" d="M0 0h31v-81H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f4)" d="M0 0h31v-81H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-81"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t4)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day4-87"><g style="--h:87px"><g class="side"><path fill="url(#s4)" d="M0 0h31v-87H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f4)" d="M0 0h31v-87H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-87"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t4)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day4-111"><g style="--h:111px"><g class="side"><path fill="url(#s4)" d="M0 0h31v-111H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f4)" d="M0 0h31v-111H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-111"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t4)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+<g id="day4-127"><g style="--h:127px"><g class="side"><path fill="url(#s4)" d="M0 0h31v-127H0Z"/></g><g transform="translate(0 31)"><g class="front"><path fill="url(#f4)" d="M0 0h31v-127H0Z"/><path stroke="#ffefcb" opacity=".38" d="M.5 0v-127"/></g></g><g class="roof"><rect width="31" height="31" rx="1" fill="url(#t4)"/><path fill="none" stroke="#fff5cc" opacity=".52" d="M0 0V31H31"/></g></g></g>
+</defs>
+<rect width="900" height="547" rx="18" fill="url(#bg)"/>
+<rect width="900" height="547" rx="18" fill="url(#sky)"/>
 <path d="M33 67H867V68H33Z" fill="url(#light)"/>
 <path d="M32 43l9-17h12l-9 17Zm17 0 9-17h6l-9 17Z" fill="#ff936e"/>
 <text x="76" y="43" font-size="23" font-weight="bold">460 contributions</text>
 <text class="s" x="865" y="42" text-anchor="end">2 Aug – 22 Dec 2026</text>
-<g transform="translate(743 116)"><title>20 Dec · 1</title><g class="column" style="animation-delay:700ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(708 118)"><title>13 Dec · 0</title><g class="column" style="animation-delay:665ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(673 120)"><title>06 Dec · 2</title><g class="column" style="animation-delay:630ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(638 122)"><title>29 Nov · 5</title><g class="column" style="animation-delay:595ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(603 124)"><title>22 Nov · 0</title><g class="column" style="animation-delay:560ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(568 126)"><title>15 Nov · 0</title><g class="column" style="animation-delay:525ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(533 128)"><title>08 Nov · 0</title><g class="column" style="animation-delay:490ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(498 130)"><title>01 Nov · 0</title><g class="column" style="animation-delay:455ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(463 132)"><title>25 Oct · 0</title><g class="column" style="animation-delay:420ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(428 134)"><title>18 Oct · 0</title><g class="column" style="animation-delay:385ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(393 136)"><title>11 Oct · 0</title><g class="column" style="animation-delay:350ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(358 138)"><title>04 Oct · 1</title><g class="column" style="animation-delay:315ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(323 140)"><title>27 Sep · 1</title><g class="column" style="animation-delay:280ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(288 142)"><title>20 Sep · 1</title><g class="column" style="animation-delay:245ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(253 144)"><title>13 Sep · 0</title><g class="column" style="animation-delay:210ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(218 146)"><title>06 Sep · 9</title><g class="column" style="animation-delay:175ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(183 148)"><title>30 Aug · 0</title><g class="column" style="animation-delay:140ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(148 150)"><title>23 Aug · 4</title><g class="column" style="animation-delay:105ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(113 152)"><title>16 Aug · 12</title><g class="column" style="animation-delay:70ms">
-<path class="base" fill="#995643" d="M13 14l31-2v-37l-31 2Z"/>
-<path class="base" fill="#cc735a" d="M0 0l13 14v-37l-13-14Z"/>
-<path class="base" fill="#ff9071" d="M0 -37l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(78 154)"><title>09 Aug · 4</title><g class="column" style="animation-delay:35ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(43 156)"><title>02 Aug · 0</title><g class="column" style="animation-delay:0ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(758 132)"><title>21 Dec · 2</title><g class="column" style="animation-delay:715ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(723 134)"><title>14 Dec · 9</title><g class="column" style="animation-delay:680ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(688 136)"><title>07 Dec · 2</title><g class="column" style="animation-delay:645ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(653 138)"><title>30 Nov · 1</title><g class="column" style="animation-delay:610ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(618 140)"><title>23 Nov · 1</title><g class="column" style="animation-delay:575ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(583 142)"><title>16 Nov · 0</title><g class="column" style="animation-delay:540ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(548 144)"><title>09 Nov · 0</title><g class="column" style="animation-delay:505ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(513 146)"><title>02 Nov · 1</title><g class="column" style="animation-delay:470ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(478 148)"><title>26 Oct · 3</title><g class="column" style="animation-delay:435ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(443 150)"><title>19 Oct · 2</title><g class="column" style="animation-delay:400ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(408 152)"><title>12 Oct · 7</title><g class="column" style="animation-delay:365ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-27l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-27l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -27l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(373 154)"><title>05 Oct · 0</title><g class="column" style="animation-delay:330ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(338 156)"><title>28 Sep · 5</title><g class="column" style="animation-delay:295ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(303 158)"><title>21 Sep · 7</title><g class="column" style="animation-delay:260ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-27l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-27l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -27l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(268 160)"><title>14 Sep · 0</title><g class="column" style="animation-delay:225ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(233 162)"><title>07 Sep · 5</title><g class="column" style="animation-delay:190ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(198 164)"><title>31 Aug · 0</title><g class="column" style="animation-delay:155ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(163 166)"><title>24 Aug · 6</title><g class="column" style="animation-delay:120ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(128 168)"><title>17 Aug · 0</title><g class="column" style="animation-delay:85ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(93 170)"><title>10 Aug · 1</title><g class="column" style="animation-delay:50ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(58 172)"><title>03 Aug · 0</title><g class="column" style="animation-delay:15ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(773 148)"><title>22 Dec · 17</title><g class="column" style="animation-delay:730ms">
-<path class="base" fill="#99825b" d="M13 14l31-2v-47l-31 2Z"/>
-<path class="base" fill="#ccae79" d="M0 0l13 14v-47l-13-14Z"/>
-<path class="base" fill="#ffda98" d="M0 -47l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(738 150)"><title>15 Dec · 5</title><g class="column" style="animation-delay:695ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(703 152)"><title>08 Dec · 14</title><g class="column" style="animation-delay:660ms">
-<path class="base" fill="#995643" d="M13 14l31-2v-41l-31 2Z"/>
-<path class="base" fill="#cc735a" d="M0 0l13 14v-41l-13-14Z"/>
-<path class="base" fill="#ff9071" d="M0 -41l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(668 154)"><title>01 Dec · 1</title><g class="column" style="animation-delay:625ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(633 156)"><title>24 Nov · 7</title><g class="column" style="animation-delay:590ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-27l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-27l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -27l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(598 158)"><title>17 Nov · 0</title><g class="column" style="animation-delay:555ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(563 160)"><title>10 Nov · 0</title><g class="column" style="animation-delay:520ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(528 162)"><title>03 Nov · 3</title><g class="column" style="animation-delay:485ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(493 164)"><title>27 Oct · 0</title><g class="column" style="animation-delay:450ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(458 166)"><title>20 Oct · 1</title><g class="column" style="animation-delay:415ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(423 168)"><title>13 Oct · 2</title><g class="column" style="animation-delay:380ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(388 170)"><title>06 Oct · 36</title><g class="column" style="animation-delay:345ms">
-<path class="base" fill="#99825b" d="M13 14l31-2v-77l-31 2Z"/>
-<path class="base" fill="#ccae79" d="M0 0l13 14v-77l-13-14Z"/>
-<path class="base" fill="#ffda98" d="M0 -77l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(353 172)"><title>29 Sep · 0</title><g class="column" style="animation-delay:310ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(318 174)"><title>22 Sep · 4</title><g class="column" style="animation-delay:275ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(283 176)"><title>15 Sep · 0</title><g class="column" style="animation-delay:240ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(248 178)"><title>08 Sep · 5</title><g class="column" style="animation-delay:205ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(213 180)"><title>01 Sep · 0</title><g class="column" style="animation-delay:170ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(178 182)"><title>25 Aug · 3</title><g class="column" style="animation-delay:135ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(143 184)"><title>18 Aug · 2</title><g class="column" style="animation-delay:100ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(108 186)"><title>11 Aug · 0</title><g class="column" style="animation-delay:65ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(73 188)"><title>04 Aug · 0</title><g class="column" style="animation-delay:30ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(753 166)"><title>16 Dec · 4</title><g class="column" style="animation-delay:710ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(718 168)"><title>09 Dec · 2</title><g class="column" style="animation-delay:675ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(683 170)"><title>02 Dec · 3</title><g class="column" style="animation-delay:640ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(648 172)"><title>25 Nov · 9</title><g class="column" style="animation-delay:605ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(613 174)"><title>18 Nov · 0</title><g class="column" style="animation-delay:570ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(578 176)"><title>11 Nov · 0</title><g class="column" style="animation-delay:535ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(543 178)"><title>04 Nov · 0</title><g class="column" style="animation-delay:500ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(508 180)"><title>28 Oct · 0</title><g class="column" style="animation-delay:465ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(473 182)"><title>21 Oct · 0</title><g class="column" style="animation-delay:430ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(438 184)"><title>14 Oct · 3</title><g class="column" style="animation-delay:395ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(403 186)"><title>07 Oct · 1</title><g class="column" style="animation-delay:360ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(368 188)"><title>30 Sep · 0</title><g class="column" style="animation-delay:325ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(333 190)"><title>23 Sep · 0</title><g class="column" style="animation-delay:290ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(298 192)"><title>16 Sep · 4</title><g class="column" style="animation-delay:255ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(263 194)"><title>09 Sep · 2</title><g class="column" style="animation-delay:220ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(228 196)"><title>02 Sep · 2</title><g class="column" style="animation-delay:185ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(193 198)"><title>26 Aug · 5</title><g class="column" style="animation-delay:150ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(158 200)"><title>19 Aug · 2</title><g class="column" style="animation-delay:115ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(123 202)"><title>12 Aug · 0</title><g class="column" style="animation-delay:80ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(88 204)"><title>05 Aug · 1</title><g class="column" style="animation-delay:45ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(768 182)"><title>17 Dec · 6</title><g class="column" style="animation-delay:725ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(733 184)"><title>10 Dec · 0</title><g class="column" style="animation-delay:690ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(698 186)"><title>03 Dec · 5</title><g class="column" style="animation-delay:655ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(663 188)"><title>26 Nov · 6</title><g class="column" style="animation-delay:620ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(628 190)"><title>19 Nov · 0</title><g class="column" style="animation-delay:585ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(593 192)"><title>12 Nov · 0</title><g class="column" style="animation-delay:550ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(558 194)"><title>05 Nov · 0</title><g class="column" style="animation-delay:515ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(523 196)"><title>29 Oct · 0</title><g class="column" style="animation-delay:480ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(488 198)"><title>22 Oct · 0</title><g class="column" style="animation-delay:445ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(453 200)"><title>15 Oct · 0</title><g class="column" style="animation-delay:410ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(418 202)"><title>08 Oct · 0</title><g class="column" style="animation-delay:375ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(383 204)"><title>01 Oct · 2</title><g class="column" style="animation-delay:340ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(348 206)"><title>24 Sep · 9</title><g class="column" style="animation-delay:305ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(313 208)"><title>17 Sep · 3</title><g class="column" style="animation-delay:270ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(278 210)"><title>10 Sep · 0</title><g class="column" style="animation-delay:235ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(243 212)"><title>03 Sep · 2</title><g class="column" style="animation-delay:200ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(208 214)"><title>27 Aug · 0</title><g class="column" style="animation-delay:165ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(173 216)"><title>20 Aug · 9</title><g class="column" style="animation-delay:130ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(138 218)"><title>13 Aug · 3</title><g class="column" style="animation-delay:95ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(103 220)"><title>06 Aug · 0</title><g class="column" style="animation-delay:60ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(783 198)"><title>18 Dec · 19</title><g class="column" style="animation-delay:740ms">
-<path class="base" fill="#99825b" d="M13 14l31-2v-50l-31 2Z"/>
-<path class="base" fill="#ccae79" d="M0 0l13 14v-50l-13-14Z"/>
-<path class="base" fill="#ffda98" d="M0 -50l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(748 200)"><title>11 Dec · 4</title><g class="column" style="animation-delay:705ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(713 202)"><title>04 Dec · 3</title><g class="column" style="animation-delay:670ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(678 204)"><title>27 Nov · 4</title><g class="column" style="animation-delay:635ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(643 206)"><title>20 Nov · 6</title><g class="column" style="animation-delay:600ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(608 208)"><title>13 Nov · 0</title><g class="column" style="animation-delay:565ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(573 210)"><title>06 Nov · 0</title><g class="column" style="animation-delay:530ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(538 212)"><title>30 Oct · 17</title><g class="column" style="animation-delay:495ms">
-<path class="base" fill="#99825b" d="M13 14l31-2v-47l-31 2Z"/>
-<path class="base" fill="#ccae79" d="M0 0l13 14v-47l-13-14Z"/>
-<path class="base" fill="#ffda98" d="M0 -47l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(503 214)"><title>23 Oct · 2</title><g class="column" style="animation-delay:460ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(468 216)"><title>16 Oct · 2</title><g class="column" style="animation-delay:425ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(433 218)"><title>09 Oct · 1</title><g class="column" style="animation-delay:390ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(398 220)"><title>02 Oct · 0</title><g class="column" style="animation-delay:355ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(363 222)"><title>25 Sep · 3</title><g class="column" style="animation-delay:320ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(328 224)"><title>18 Sep · 3</title><g class="column" style="animation-delay:285ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(293 226)"><title>11 Sep · 1</title><g class="column" style="animation-delay:250ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(258 228)"><title>04 Sep · 8</title><g class="column" style="animation-delay:215ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-29l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-29l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -29l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(223 230)"><title>28 Aug · 5</title><g class="column" style="animation-delay:180ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(188 232)"><title>21 Aug · 6</title><g class="column" style="animation-delay:145ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(153 234)"><title>14 Aug · 6</title><g class="column" style="animation-delay:110ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(118 236)"><title>07 Aug · 0</title><g class="column" style="animation-delay:75ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(798 214)"><title>19 Dec · 4</title><g class="column" style="animation-delay:755ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(763 216)"><title>12 Dec · 6</title><g class="column" style="animation-delay:720ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(728 218)"><title>05 Dec · 0</title><g class="column" style="animation-delay:685ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(693 220)"><title>28 Nov · 4</title><g class="column" style="animation-delay:650ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-19l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-19l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -19l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(658 222)"><title>21 Nov · 15</title><g class="column" style="animation-delay:615ms">
-<path class="base" fill="#99825b" d="M13 14l31-2v-43l-31 2Z"/>
-<path class="base" fill="#ccae79" d="M0 0l13 14v-43l-13-14Z"/>
-<path class="base" fill="#ffda98" d="M0 -43l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(623 224)"><title>14 Nov · 0</title><g class="column" style="animation-delay:580ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(588 226)"><title>07 Nov · 0</title><g class="column" style="animation-delay:545ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(553 228)"><title>31 Oct · 0</title><g class="column" style="animation-delay:510ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(518 230)"><title>24 Oct · 1</title><g class="column" style="animation-delay:475ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(483 232)"><title>17 Oct · 2</title><g class="column" style="animation-delay:440ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-13l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-13l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -13l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(448 234)"><title>10 Oct · 3</title><g class="column" style="animation-delay:405ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-16l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-16l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -16l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(413 236)"><title>03 Oct · 5</title><g class="column" style="animation-delay:370ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-22l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-22l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -22l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(378 238)"><title>26 Sep · 1</title><g class="column" style="animation-delay:335ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(343 240)"><title>19 Sep · 1</title><g class="column" style="animation-delay:300ms">
-<path class="base" fill="#583656" d="M13 14l31-2v-9l-31 2Z"/>
-<path class="base" fill="#754873" d="M0 0l13 14v-9l-13-14Z"/>
-<path class="base" fill="#935a90" d="M0 -9l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(308 242)"><title>12 Sep · 0</title><g class="column" style="animation-delay:265ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(273 244)"><title>05 Sep · 29</title><g class="column" style="animation-delay:230ms">
-<path class="base" fill="#99825b" d="M13 14l31-2v-67l-31 2Z"/>
-<path class="base" fill="#ccae79" d="M0 0l13 14v-67l-13-14Z"/>
-<path class="base" fill="#ffda98" d="M0 -67l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(238 246)"><title>29 Aug · 0</title><g class="column" style="animation-delay:195ms">
-<path class="base" fill="#301c2e" d="M13 14l31-2v-3l-31 2Z"/>
-<path class="base" fill="#40263d" d="M0 0l13 14v-3l-13-14Z"/>
-<path class="base" fill="#50304d" d="M0 -3l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(203 248)"><title>22 Aug · 9</title><g class="column" style="animation-delay:160ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(168 250)"><title>15 Aug · 6</title><g class="column" style="animation-delay:125ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-24l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-24l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -24l31-2 13 14-31 2Z"/></g></g>
-<g transform="translate(133 252)"><title>08 Aug · 9</title><g class="column" style="animation-delay:90ms">
-<path class="base" fill="#7c4352" d="M13 14l31-2v-31l-31 2Z"/>
-<path class="base" fill="#a65a6d" d="M0 0l13 14v-31l-13-14Z"/>
-<path class="base" fill="#d07189" d="M0 -31l31-2 13 14-31 2Z"/></g></g>
-<text class="s" x="135" y="289">Aug</text>
-<text class="s" x="275" y="281">Sep</text>
-<text class="s" x="415" y="273">Oct</text>
-<text class="s" x="590" y="263">Nov</text>
-<text class="s" x="730" y="255">Dec</text>
-<text class="s" x="643" y="305">Less</text><text class="s" x="814" y="305">More</text>
-<rect x="689" y="292" width="16" height="14" rx="3" fill="#50304d"/>
-<rect x="713" y="292" width="16" height="14" rx="3" fill="#935a90"/>
-<rect x="737" y="292" width="16" height="14" rx="3" fill="#d07189"/>
-<rect x="761" y="292" width="16" height="14" rx="3" fill="#ff9071"/>
-<rect x="785" y="292" width="16" height="14" rx="3" fill="#ffda98"/>
-</svg>
+<g transform="translate(450 310) scale(1 0.54)"><g class="orbit">
+<rect x="-389" y="-101" width="778" height="273" fill="#0d0919" opacity=".83" filter="url(#blur)"/>
+<g transform="translate(-385 -133)">
+<g class="side"><path fill="#1a1128" d="M0 0h266v17H0Z"/><path stroke="#a14a76" stroke-width="2" d="M0 10h266"/></g>
+<g transform="translate(0 266)"><g class="front"><path fill="#2c1936" d="M0 0h770v17H0Z"/><path stroke="#ff915b" stroke-width="2" d="M0 10h770"/></g></g>
+<rect width="770" height="266" fill="#2a182f" stroke="#be6080" stroke-width="1.5"/></g>
+<g><title>20 Dec · 1</title><use href="#day1-18" x="345" y="-123"/></g>
+<g><title>13 Dec · 0</title><use href="#day0-5" x="309" y="-123"/></g>
+<g><title>06 Dec · 2</title><use href="#day1-25" x="273" y="-123"/></g>
+<g><title>29 Nov · 5</title><use href="#day2-40" x="237" y="-123"/></g>
+<g><title>22 Nov · 0</title><use href="#day0-5" x="201" y="-123"/></g>
+<g><title>15 Nov · 0</title><use href="#day0-5" x="165" y="-123"/></g>
+<g><title>08 Nov · 0</title><use href="#day0-5" x="129" y="-123"/></g>
+<g><title>01 Nov · 0</title><use href="#day0-5" x="93" y="-123"/></g>
+<g><title>25 Oct · 0</title><use href="#day0-5" x="57" y="-123"/></g>
+<g><title>18 Oct · 0</title><use href="#day0-5" x="21" y="-123"/></g>
+<g><title>11 Oct · 0</title><use href="#day0-5" x="-15" y="-123"/></g>
+<g><title>04 Oct · 1</title><use href="#day1-18" x="-51" y="-123"/></g>
+<g><title>27 Sep · 1</title><use href="#day1-18" x="-87" y="-123"/></g>
+<g><title>20 Sep · 1</title><use href="#day1-18" x="-123" y="-123"/></g>
+<g><title>13 Sep · 0</title><use href="#day0-5" x="-159" y="-123"/></g>
+<g><title>06 Sep · 9</title><use href="#day2-56" x="-195" y="-123"/></g>
+<g><title>30 Aug · 0</title><use href="#day0-5" x="-231" y="-123"/></g>
+<g><title>23 Aug · 4</title><use href="#day1-36" x="-267" y="-123"/></g>
+<g><title>16 Aug · 12</title><use href="#day3-66" x="-303" y="-123"/></g>
+<g><title>09 Aug · 4</title><use href="#day1-36" x="-339" y="-123"/></g>
+<g><title>02 Aug · 0</title><use href="#day0-5" x="-375" y="-123"/></g>
+<g><title>21 Dec · 2</title><use href="#day1-25" x="345" y="-87"/></g>
+<g><title>14 Dec · 9</title><use href="#day2-56" x="309" y="-87"/></g>
+<g><title>07 Dec · 2</title><use href="#day1-25" x="273" y="-87"/></g>
+<g><title>30 Nov · 1</title><use href="#day1-18" x="237" y="-87"/></g>
+<g><title>23 Nov · 1</title><use href="#day1-18" x="201" y="-87"/></g>
+<g><title>16 Nov · 0</title><use href="#day0-5" x="165" y="-87"/></g>
+<g><title>09 Nov · 0</title><use href="#day0-5" x="129" y="-87"/></g>
+<g><title>02 Nov · 1</title><use href="#day1-18" x="93" y="-87"/></g>
+<g><title>26 Oct · 3</title><use href="#day1-30" x="57" y="-87"/></g>
+<g><title>19 Oct · 2</title><use href="#day1-25" x="21" y="-87"/></g>
+<g><title>12 Oct · 7</title><use href="#day2-48" x="-15" y="-87"/></g>
+<g><title>05 Oct · 0</title><use href="#day0-5" x="-51" y="-87"/></g>
+<g><title>28 Sep · 5</title><use href="#day2-40" x="-87" y="-87"/></g>
+<g><title>21 Sep · 7</title><use href="#day2-48" x="-123" y="-87"/></g>
+<g><title>14 Sep · 0</title><use href="#day0-5" x="-159" y="-87"/></g>
+<g><title>07 Sep · 5</title><use href="#day2-40" x="-195" y="-87"/></g>
+<g><title>31 Aug · 0</title><use href="#day0-5" x="-231" y="-87"/></g>
+<g><title>24 Aug · 6</title><use href="#day2-44" x="-267" y="-87"/></g>
+<g><title>17 Aug · 0</title><use href="#day0-5" x="-303" y="-87"/></g>
+<g><title>10 Aug · 1</title><use href="#day1-18" x="-339" y="-87"/></g>
+<g><title>03 Aug · 0</title><use href="#day0-5" x="-375" y="-87"/></g>
+<g><title>22 Dec · 17</title><use href="#day4-81" x="345" y="-51"/></g>
+<g><title>15 Dec · 5</title><use href="#day2-40" x="309" y="-51"/></g>
+<g><title>08 Dec · 14</title><use href="#day3-72" x="273" y="-51"/></g>
+<g><title>01 Dec · 1</title><use href="#day1-18" x="237" y="-51"/></g>
+<g><title>24 Nov · 7</title><use href="#day2-48" x="201" y="-51"/></g>
+<g><title>17 Nov · 0</title><use href="#day0-5" x="165" y="-51"/></g>
+<g><title>10 Nov · 0</title><use href="#day0-5" x="129" y="-51"/></g>
+<g><title>03 Nov · 3</title><use href="#day1-30" x="93" y="-51"/></g>
+<g><title>27 Oct · 0</title><use href="#day0-5" x="57" y="-51"/></g>
+<g><title>20 Oct · 1</title><use href="#day1-18" x="21" y="-51"/></g>
+<g><title>13 Oct · 2</title><use href="#day1-25" x="-15" y="-51"/></g>
+<g><title>06 Oct · 36</title><use href="#day4-127" x="-51" y="-51"/></g>
+<g><title>29 Sep · 0</title><use href="#day0-5" x="-87" y="-51"/></g>
+<g><title>22 Sep · 4</title><use href="#day1-36" x="-123" y="-51"/></g>
+<g><title>15 Sep · 0</title><use href="#day0-5" x="-159" y="-51"/></g>
+<g><title>08 Sep · 5</title><use href="#day2-40" x="-195" y="-51"/></g>
+<g><title>01 Sep · 0</title><use href="#day0-5" x="-231" y="-51"/></g>
+<g><title>25 Aug · 3</title><use href="#day1-30" x="-267" y="-51"/></g>
+<g><title>18 Aug · 2</title><use href="#day1-25" x="-303" y="-51"/></g>
+<g><title>11 Aug · 0</title><use href="#day0-5" x="-339" y="-51"/></g>
+<g><title>04 Aug · 0</title><use href="#day0-5" x="-375" y="-51"/></g>
+<g><title>16 Dec · 4</title><use href="#day1-36" x="309" y="-15"/></g>
+<g><title>09 Dec · 2</title><use href="#day1-25" x="273" y="-15"/></g>
+<g><title>02 Dec · 3</title><use href="#day1-30" x="237" y="-15"/></g>
+<g><title>25 Nov · 9</title><use href="#day2-56" x="201" y="-15"/></g>
+<g><title>18 Nov · 0</title><use href="#day0-5" x="165" y="-15"/></g>
+<g><title>11 Nov · 0</title><use href="#day0-5" x="129" y="-15"/></g>
+<g><title>04 Nov · 0</title><use href="#day0-5" x="93" y="-15"/></g>
+<g><title>28 Oct · 0</title><use href="#day0-5" x="57" y="-15"/></g>
+<g><title>21 Oct · 0</title><use href="#day0-5" x="21" y="-15"/></g>
+<g><title>14 Oct · 3</title><use href="#day1-30" x="-15" y="-15"/></g>
+<g><title>07 Oct · 1</title><use href="#day1-18" x="-51" y="-15"/></g>
+<g><title>30 Sep · 0</title><use href="#day0-5" x="-87" y="-15"/></g>
+<g><title>23 Sep · 0</title><use href="#day0-5" x="-123" y="-15"/></g>
+<g><title>16 Sep · 4</title><use href="#day1-36" x="-159" y="-15"/></g>
+<g><title>09 Sep · 2</title><use href="#day1-25" x="-195" y="-15"/></g>
+<g><title>02 Sep · 2</title><use href="#day1-25" x="-231" y="-15"/></g>
+<g><title>26 Aug · 5</title><use href="#day2-40" x="-267" y="-15"/></g>
+<g><title>19 Aug · 2</title><use href="#day1-25" x="-303" y="-15"/></g>
+<g><title>12 Aug · 0</title><use href="#day0-5" x="-339" y="-15"/></g>
+<g><title>05 Aug · 1</title><use href="#day1-18" x="-375" y="-15"/></g>
+<g><title>17 Dec · 6</title><use href="#day2-44" x="309" y="21"/></g>
+<g><title>10 Dec · 0</title><use href="#day0-5" x="273" y="21"/></g>
+<g><title>03 Dec · 5</title><use href="#day2-40" x="237" y="21"/></g>
+<g><title>26 Nov · 6</title><use href="#day2-44" x="201" y="21"/></g>
+<g><title>19 Nov · 0</title><use href="#day0-5" x="165" y="21"/></g>
+<g><title>12 Nov · 0</title><use href="#day0-5" x="129" y="21"/></g>
+<g><title>05 Nov · 0</title><use href="#day0-5" x="93" y="21"/></g>
+<g><title>29 Oct · 0</title><use href="#day0-5" x="57" y="21"/></g>
+<g><title>22 Oct · 0</title><use href="#day0-5" x="21" y="21"/></g>
+<g><title>15 Oct · 0</title><use href="#day0-5" x="-15" y="21"/></g>
+<g><title>08 Oct · 0</title><use href="#day0-5" x="-51" y="21"/></g>
+<g><title>01 Oct · 2</title><use href="#day1-25" x="-87" y="21"/></g>
+<g><title>24 Sep · 9</title><use href="#day2-56" x="-123" y="21"/></g>
+<g><title>17 Sep · 3</title><use href="#day1-30" x="-159" y="21"/></g>
+<g><title>10 Sep · 0</title><use href="#day0-5" x="-195" y="21"/></g>
+<g><title>03 Sep · 2</title><use href="#day1-25" x="-231" y="21"/></g>
+<g><title>27 Aug · 0</title><use href="#day0-5" x="-267" y="21"/></g>
+<g><title>20 Aug · 9</title><use href="#day2-56" x="-303" y="21"/></g>
+<g><title>13 Aug · 3</title><use href="#day1-30" x="-339" y="21"/></g>
+<g><title>06 Aug · 0</title><use href="#day0-5" x="-375" y="21"/></g>
+<g><title>18 Dec · 19</title><use href="#day4-87" x="309" y="57"/></g>
+<g><title>11 Dec · 4</title><use href="#day1-36" x="273" y="57"/></g>
+<g><title>04 Dec · 3</title><use href="#day1-30" x="237" y="57"/></g>
+<g><title>27 Nov · 4</title><use href="#day1-36" x="201" y="57"/></g>
+<g><title>20 Nov · 6</title><use href="#day2-44" x="165" y="57"/></g>
+<g><title>13 Nov · 0</title><use href="#day0-5" x="129" y="57"/></g>
+<g><title>06 Nov · 0</title><use href="#day0-5" x="93" y="57"/></g>
+<g><title>30 Oct · 17</title><use href="#day4-81" x="57" y="57"/></g>
+<g><title>23 Oct · 2</title><use href="#day1-25" x="21" y="57"/></g>
+<g><title>16 Oct · 2</title><use href="#day1-25" x="-15" y="57"/></g>
+<g><title>09 Oct · 1</title><use href="#day1-18" x="-51" y="57"/></g>
+<g><title>02 Oct · 0</title><use href="#day0-5" x="-87" y="57"/></g>
+<g><title>25 Sep · 3</title><use href="#day1-30" x="-123" y="57"/></g>
+<g><title>18 Sep · 3</title><use href="#day1-30" x="-159" y="57"/></g>
+<g><title>11 Sep · 1</title><use href="#day1-18" x="-195" y="57"/></g>
+<g><title>04 Sep · 8</title><use href="#day2-52" x="-231" y="57"/></g>
+<g><title>28 Aug · 5</title><use href="#day2-40" x="-267" y="57"/></g>
+<g><title>21 Aug · 6</title><use href="#day2-44" x="-303" y="57"/></g>
+<g><title>14 Aug · 6</title><use href="#day2-44" x="-339" y="57"/></g>
+<g><title>07 Aug · 0</title><use href="#day0-5" x="-375" y="57"/></g>
+<g><title>19 Dec · 4</title><use href="#day1-36" x="309" y="93"/></g>
+<g><title>12 Dec · 6</title><use href="#day2-44" x="273" y="93"/></g>
+<g><title>05 Dec · 0</title><use href="#day0-5" x="237" y="93"/></g>
+<g><title>28 Nov · 4</title><use href="#day1-36" x="201" y="93"/></g>
+<g><title>21 Nov · 15</title><use href="#day4-75" x="165" y="93"/></g>
+<g><title>14 Nov · 0</title><use href="#day0-5" x="129" y="93"/></g>
+<g><title>07 Nov · 0</title><use href="#day0-5" x="93" y="93"/></g>
+<g><title>31 Oct · 0</title><use href="#day0-5" x="57" y="93"/></g>
+<g><title>24 Oct · 1</title><use href="#day1-18" x="21" y="93"/></g>
+<g><title>17 Oct · 2</title><use href="#day1-25" x="-15" y="93"/></g>
+<g><title>10 Oct · 3</title><use href="#day1-30" x="-51" y="93"/></g>
+<g><title>03 Oct · 5</title><use href="#day2-40" x="-87" y="93"/></g>
+<g><title>26 Sep · 1</title><use href="#day1-18" x="-123" y="93"/></g>
+<g><title>19 Sep · 1</title><use href="#day1-18" x="-159" y="93"/></g>
+<g><title>12 Sep · 0</title><use href="#day0-5" x="-195" y="93"/></g>
+<g><title>05 Sep · 29</title><use href="#day4-111" x="-231" y="93"/></g>
+<g><title>29 Aug · 0</title><use href="#day0-5" x="-267" y="93"/></g>
+<g><title>22 Aug · 9</title><use href="#day2-56" x="-303" y="93"/></g>
+<g><title>15 Aug · 6</title><use href="#day2-44" x="-339" y="93"/></g>
+<g><title>08 Aug · 9</title><use href="#day2-56" x="-375" y="93"/></g>
+<g transform="translate(-360 208)"><text class="label s" text-anchor="middle">Aug</text></g>
+<g transform="translate(-216 208)"><text class="label s" text-anchor="middle">Sep</text></g>
+<g transform="translate(-72 208)"><text class="label s" text-anchor="middle">Oct</text></g>
+<g transform="translate(108 208)"><text class="label s" text-anchor="middle">Nov</text></g>
+<g transform="translate(252 208)"><text class="label s" text-anchor="middle">Dec</text></g>
+</g></g><g transform="translate(0 516)"><text class="s" x="643">Less</text><text class="s" x="814">More</text>
+<rect x="689" y="-13" width="16" height="14" rx="3" fill="url(#t0)"/>
+<rect x="713" y="-13" width="16" height="14" rx="3" fill="url(#t1)"/>
+<rect x="737" y="-13" width="16" height="14" rx="3" fill="url(#t2)"/>
+<rect x="761" y="-13" width="16" height="14" rx="3" fill="url(#t3)"/>
+<rect x="785" y="-13" width="16" height="14" rx="3" fill="url(#t4)"/>
+</g></svg>
