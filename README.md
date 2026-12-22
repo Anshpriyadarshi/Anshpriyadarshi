@@ -1,61 +1,43 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30" width="30" alt="Developer"> I'm Ansh Priyadarshi</h1>
+# Ansh Priyadarshi
 
-<p align="center">
-  <em>Building ideas into code, one commit at a time.</em>
-</p>
+**Frontend and Python developer** · B.Tech student in Computer Science and Engineering
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Ansh's banner" width="100%" />
-</p>
+I like building interfaces that answer practical questions. In CabSense, riders can see why their pickup time was chosen. In ParkPilot, drivers can see which spaces are free before they arrive.
 
-## 📌 About Me
-- 💡 I’m Ansh Priyadarshi, a student and aspiring developer learning Python and web development while building projects and turning ideas into code.
+As an aspiring software engineer, I’m exploring AI and machine learning. I’m open to frontend internships, hackathons and project collaborations.
 
-## 📊 GitHub Stats
+[LinkedIn](https://www.linkedin.com/in/ansh-priyadarshi-868b43427/) · [GitHub](https://github.com/Anshpriyadarshi) · [ansh.priyadarshi.cg@gmail.com](mailto:ansh.priyadarshi.cg@gmail.com)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Anshpriyadarshi&amp;background=0B1B2A&amp;ring=BD93F9&amp;fire=FF79C6&amp;currStreakLabel=BD93F9&amp;sideLabels=C4B5FD&amp;currStreakNum=F3E8FF&amp;sideNums=F3E8FF&amp;dates=C4B5FD&amp;hide_border=true" alt="Ansh Priyadarshi's GitHub Streak" width="100%" />
-</p>
+## Selected projects
 
-## 🌌 The City I Built This Year
+### CabSense · Shared employee transport
 
-<p align="center">
-  <a href="https://gitcity.natrajx.in/Anshpriyadarshi">
-    <img src="https://gitcity.natrajx.in/api/svg?u=Anshpriyadarshi&amp;theme=aurora" alt="Ansh Priyadarshi's GitHub contributions as an Aurora 3D city" width="100%" />
-  </a>
-</p>
+**First place at HackManthan 2026 with Team Brahmastra**
 
-## 🛠️ Languages & Tools
+Our team built a browser demo that plans shared cab routes and explains each rider’s pickup time. It uses simulated GPS data to alert transport staff when a cab runs late or leaves its route.
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /></p>
+I helped design the onboarding flow, the journey tracker and the monitoring dashboard. I also worked on the animations and interactions across these screens.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+[Try the demo](https://cabsensebrahmastra.vercel.app/) · [View source](https://github.com/Anshpriyadarshi/22_Team_Brahmastra)
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+### [ParkPilot](https://github.com/Anshpriyadarshi/Codex_Environment) · Smart parking
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+Drivers can find a space, reserve it and get a parking pass. Staff can manage arrivals and departures. This Odoo demo simulates payments and gate operations.
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+### [VYBE](https://github.com/Anshpriyadarshi/PixelRush-Team_Hackthanos_SU) · Campus events
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-handle">
-    <img src="https://img.shields.io/badge/LinkedIn-0B1B2A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=BD93F9" alt="LinkedIn" />
-  </a>
-  <a href="mailto:you@example.com">
-    <img src="https://img.shields.io/badge/Email-0B1B2A?style=for-the-badge&amp;logo=gmail&amp;logoColor=BD93F9" alt="Email" />
-  </a>
-</p>
+A responsive interface for discovering campus hackathons, workshops and festivals. The landing page highlights a featured event and uses a CSS toggle to switch between light and dark themes.
 
----
+## Skills and tools
 
-<p align="center">
-  <em>Keep learning. Keep building. Keep moving forward. 🚀</em>
-</p>
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, Python, Java |
+| Frontend | HTML5, CSS3, GSAP, Anime.js |
+| Backend | Node.js |
+| Design and development | Figma, VS Code, Git, GitHub, Claude Code, OpenAI Codex |
+| Environment and deployment | Linux, Docker, Vercel, Render |
+
+## LeetCode
+
+[![Ansh Priyadarshi’s LeetCode statistics and total problems solved](https://leetcard.jacoblin.cool/Anshpriyadarshi?font=Inter)](https://leetcode.com/u/Anshpriyadarshi/)
