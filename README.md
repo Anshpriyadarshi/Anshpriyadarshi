@@ -1,18 +1,22 @@
-# ![Ansh Priyadarshi — Frontend and Python Developer. Two supercars race past a sunset skyline.](./Skyline-Race.gif)
+![Ansh Priyadarshi — Frontend and Python Developer](./Skyline-Race.gif)
 
-**Frontend and Python developer** · B.Tech student in Computer Science and Engineering
+![I build with JavaScript and Python, design motion and compete in hackathons.](./assets/intro.svg)
+
+I’m a **B.Tech student in Computer Science and Engineering** and an aspiring software engineer. I’m looking for a frontend internship and teammates for hackathons.
 
 I like building interfaces that answer practical questions. In CabSense, riders can see why their pickup time was chosen. In ParkPilot, drivers can see which spaces are free before they arrive.
 
-As an aspiring software engineer, I’m exploring AI and machine learning. I’m open to frontend internships, hackathons and project collaborations.
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/ansh-priyadarshi-868b43427/) [![GitHub](./assets/github.svg)](https://github.com/Anshpriyadarshi) [![Email Ansh](./assets/email.svg)](mailto:ansh.priyadarshi.cg@gmail.com) [![Open to internships](./assets/internships.svg)](mailto:ansh.priyadarshi.cg@gmail.com?subject=Frontend%20internship)
 
-[LinkedIn](https://www.linkedin.com/in/ansh-priyadarshi-868b43427/) · [GitHub](https://github.com/Anshpriyadarshi) · [ansh.priyadarshi.cg@gmail.com](mailto:ansh.priyadarshi.cg@gmail.com)
+<img src="./assets/divider.svg" width="900" alt="">
+
+## Awards
+
+[![First place at HackManthan 2026 with Team Brahmastra for CabSense](./assets/award.svg)](https://github.com/Anshpriyadarshi/22_Team_Brahmastra)
 
 ## Selected projects
 
 ### CabSense · Shared employee transport
-
-**First place at HackManthan 2026 with Team Brahmastra**
 
 Our team built a browser demo that plans shared cab routes and explains each rider’s pickup time. It uses simulated GPS data to alert transport staff when a cab runs late or leaves its route.
 
@@ -23,6 +27,8 @@ I helped design the onboarding flow, the journey tracker and the monitoring dash
 ### [ParkPilot](https://github.com/Anshpriyadarshi/Codex_Environment) · Smart parking
 
 Drivers can find a space, reserve it and get a parking pass. Staff can manage arrivals and departures. This Odoo demo simulates payments and gate operations.
+
+<img src="./assets/divider.svg" width="900" alt="">
 
 ## Skills and tools
 
@@ -38,6 +44,21 @@ Drivers can find a space, reserve it and get a parking pass. Staff can manage ar
 
 <img src="./assets/skills/git.svg" width="94" height="80" alt="Git" title="Git"> <img src="./assets/skills/github.svg" width="94" height="80" alt="GitHub" title="GitHub"> <img src="./assets/skills/linux.svg" width="94" height="80" alt="Linux" title="Linux"> <img src="./assets/skills/docker.svg" width="94" height="80" alt="Docker" title="Docker"> <img src="./assets/skills/vercel.svg" width="94" height="80" alt="Vercel" title="Vercel"> <img src="./assets/skills/render.svg" width="94" height="80" alt="Render" title="Render">
 
+<img src="./assets/divider.svg" width="900" alt="">
+
+## Currently learning
+
+- **Python file handling** — reading, updating and saving records in CSV and JSON files.
+- **AI and machine learning** — exploring how models learn patterns from data.
+
+<img src="./assets/divider.svg" width="900" alt="">
+
 ## GitHub activity
 
 [![Total public commits, current commit streak and daily activity over the last 14 days in India time](./daily-commits.svg)](https://github.com/search?q=author%3AAnshpriyadarshi+is%3Apublic&type=commits&s=author-date&o=desc)
+
+### 3D contribution calendar
+
+[![3D calendar of my recent GitHub contributions](./assets/calendar.svg)](https://github.com/Anshpriyadarshi?tab=overview)
+
+[![Thanks for stopping by. Let’s build something together.](./assets/footer.svg)](mailto:ansh.priyadarshi.cg@gmail.com)

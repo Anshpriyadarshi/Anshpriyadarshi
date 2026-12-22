@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 48" width="625" height="48" role="img"><title>Frontend and Python developer · HackManthan winner</title><style>text{fill:#49304c}@media(prefers-color-scheme:dark){text{fill:#ffd4bb}}.cursor{opacity:0}@media(prefers-reduced-motion:no-preference){.cursor{opacity:1}@keyframes text0{0%,32%{opacity:1}33.3%,100%{opacity:0}}
+@keyframes typing0{0%{transform:translateX(-504.0px)}16%,29%{transform:translateX(0)}32%,100%{transform:translateX(-504.0px)}}
+@keyframes caret0{0%{transform:translateX(0)}16%,29%{transform:translateX(504.0px)}32%,100%{transform:translateX(0)}}
+.line0{animation:text0 15s linear -1.5s infinite}
+.line0 .mask{animation:typing0 15s steps(35) -1.5s infinite}
+.line0 .cursor{animation:caret0 15s steps(35) -1.5s infinite}@keyframes text1{0%,32%{opacity:1}33.3%,100%{opacity:0}}
+@keyframes typing1{0%{transform:translateX(-561.6px)}16%,29%{transform:translateX(0)}32%,100%{transform:translateX(-561.6px)}}
+@keyframes caret1{0%{transform:translateX(0)}16%,29%{transform:translateX(561.6px)}32%,100%{transform:translateX(0)}}
+.line1{animation:text1 15s linear 3.5s infinite}
+.line1 .mask{animation:typing1 15s steps(39) 3.5s infinite}
+.line1 .cursor{animation:caret1 15s steps(39) 3.5s infinite}@keyframes text2{0%,32%{opacity:1}33.3%,100%{opacity:0}}
+@keyframes typing2{0%{transform:translateX(-561.6px)}16%,29%{transform:translateX(0)}32%,100%{transform:translateX(-561.6px)}}
+@keyframes caret2{0%{transform:translateX(0)}16%,29%{transform:translateX(561.6px)}32%,100%{transform:translateX(0)}}
+.line2{animation:text2 15s linear 8.5s infinite}
+.line2 .mask{animation:typing2 15s steps(39) 8.5s infinite}
+.line2 .cursor{animation:caret2 15s steps(39) 8.5s infinite}}</style><path d="M3 14L15 24L3 34" fill="none" stroke="#ef805c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(32 0)"><clipPath id="c0"><rect class="mask" x="0" width="504.0" height="48"/></clipPath>
+<g class="line0" opacity="1"><text clip-path="url(#c0)" x="0" y="33" font-size="24" font-family="monospace" font-weight="bold" textLength="504.0" lengthAdjust="spacingAndGlyphs">I build with JavaScript and Python.</text><rect x="0" y="11" class="cursor" height="26" width="3" rx="1.5" fill="#f48a65"/></g><clipPath id="c1"><rect class="mask" x="0" width="561.6" height="48"/></clipPath>
+<g class="line1" opacity="0"><text clip-path="url(#c1)" x="0" y="33" font-size="24" font-family="monospace" font-weight="bold" textLength="561.6" lengthAdjust="spacingAndGlyphs">I design motion with GSAP and Anime.js.</text><rect x="0" y="11" class="cursor" height="26" width="3" rx="1.5" fill="#f48a65"/></g><clipPath id="c2"><rect class="mask" x="0" width="561.6" height="48"/></clipPath>
+<g class="line2" opacity="0"><text clip-path="url(#c2)" x="0" y="33" font-size="24" font-family="monospace" font-weight="bold" textLength="561.6" lengthAdjust="spacingAndGlyphs">I won HackManthan with Team Brahmastra.</text><rect x="0" y="11" class="cursor" height="26" width="3" rx="1.5" fill="#f48a65"/></g></g></svg>

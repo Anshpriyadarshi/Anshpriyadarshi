@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - '.github/commits.py'
+      - '.github/contributions.py'
       - '.github/workflows/daily-commits.yml'
 
 permissions:
@@ -25,11 +26,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Count public commits by date in India
         run: python3 .github/commits.py
-      - name: Save the chart only if it changed
+      - name: Update 3D calendar from public GitHub contributions
+        continue-on-error: true
+        run: python3 .github/contributions.py
+      - name: Save the charts only if they changed
         run: |
-          git add -- daily-commits.svg
+          git add -- daily-commits.svg assets/calendar.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh daily commit chart" -- daily-commits.svg
+          git commit -m "Refresh GitHub activity charts" -- daily-commits.svg assets/calendar.svg
           git push origin HEAD:main

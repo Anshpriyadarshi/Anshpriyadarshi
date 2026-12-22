@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 80" width="94" height="80" role="img">
 <title>Figma</title>
 <!-- Icon source: SVGL -->
-<rect x="1.5" y="1.5" width="91" height="75" rx="12" fill="#f5f8fc" stroke="#dbe3ed"/>
+<rect x="1.5" y="1.5" width="91" height="75" rx="12" fill="#f5f8fc" stroke="#dbe3ed"/><style>@keyframes lift{0%,18%,100%{transform:translateY(0)}8%{transform:translateY(-3px)}}@media(prefers-reduced-motion:no-preference){.logo{animation:lift 8s ease-in-out -4.72s infinite}}</style><g class="logo">
 <svg viewBox="0 0 54 80" fill="none" xmlns="http://www.w3.org/2000/svg" x="29.0" y="9.0" width="36" height="36">
 <g clip-path="url(#clip0_912_3)">
 <path d="M13.3333 80.0002C20.6933 80.0002 26.6667 74.0268 26.6667 66.6668V53.3335H13.3333C5.97333 53.3335 0 59.3068 0 66.6668C0 74.0268 5.97333 80.0002 13.3333 80.0002Z" fill="#0ACF83"/>
@@ -16,5 +16,5 @@
 </clipPath>
 </defs>
 </svg>
-<text x="47" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#1a2d46">Figma</text>
+</g><text x="47" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#1a2d46">Figma</text>
 </svg>
