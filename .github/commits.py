@@ -3,6 +3,8 @@ from collections import Counter
 from datetime import datetime, timedelta
 from json import load
 from pathlib import Path
+from time import sleep
+from urllib.error import URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -22,6 +24,21 @@ def current_streak(counts, today):
 
 
 def fetch(today):
+    """Restart the search if GitHub times out or returns partial results."""
+    for attempt, page_size in enumerate((100, 80, 60, 50)):
+        try:
+            return search(today, page_size)
+        except (URLError, TimeoutError, IncompleteSearch):
+            if attempt == 3:
+                raise
+            sleep(3 * 2**attempt)
+
+
+class IncompleteSearch(RuntimeError):
+    pass
+
+
+def search(today, page_size):
     """Use the all-time search total and page back until the streak has a gap."""
     base_query = f"author:{USER} is:public"
     query = base_query
@@ -30,14 +47,14 @@ def fetch(today):
     page = 1
     while True:
         params = urlencode({"q": query, "sort": "author-date", "order": "desc",
-                            "per_page": 100, "page": page})
+                            "per_page": page_size, "page": page})
         req = Request("https://api.github.com/search/commits?" + params,
                       headers={"Accept": "application/vnd.github+json",
                                "User-Agent": "Anshpriyadarshi-profile-chart"})
         with urlopen(req, timeout=45) as response:
             data = load(response)
         if data["incomplete_results"]:
-            raise RuntimeError("Incomplete search. Keep the previous chart.")
+            raise IncompleteSearch("Incomplete search. Keep the previous chart.")
         if total is None:
             total = data["total_count"]
         for row in data["items"]:
@@ -49,7 +66,7 @@ def fetch(today):
         counts = Counter(stamp.date() for stamp in seen.values())
         length, last = current_streak(counts, today)
         cutoff = min(today - 13*DAY, last - length*DAY)
-        if page*100 >= data["total_count"] or (seen and min(counts) < cutoff):
+        if page*page_size >= data["total_count"] or (seen and min(counts) < cutoff):
             return total, counts
         if page == 10:
             # Continue by date if a long streak exceeds a search window.

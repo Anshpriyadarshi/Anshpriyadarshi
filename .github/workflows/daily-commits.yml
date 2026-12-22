@@ -27,9 +27,10 @@ jobs:
       - name: Count public commits by date in India
         run: python3 .github/commits.py
       - name: Update 3D calendar from public GitHub contributions
-        continue-on-error: true
+        if: ${{ !cancelled() }}
         run: python3 .github/contributions.py
       - name: Save the charts only if they changed
+        if: ${{ !cancelled() }}
         run: |
           git add -- daily-commits.svg assets/calendar.svg
           if git diff --cached --quiet; then exit 0; fi
