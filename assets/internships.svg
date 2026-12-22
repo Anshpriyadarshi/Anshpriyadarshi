@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 37" width="192" height="37" role="img"><title>Open to internships</title><rect x=".5" y=".5" width="191" height="36" rx="10" fill="#0a3e3b" stroke="#267267"/><circle cx="18" cy="18.5" r="9" fill="#115952"/><circle cx="18" cy="18.5" r="4" fill="#67e5c2"/><text x="34" y="24" font-size="15" font-family="Arial,sans-serif" fill="#a1f5dc" font-weight="bold">Open to internships</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 37" width="192" height="37" role="img">
+<title>Open to internships</title>
+<defs>
+  <linearGradient id="ink" x2="0" y2="1">
+    <stop stop-color="#393343"/><stop offset=".11" stop-color="#191822"/>
+    <stop offset=".47" stop-color="#070710"/><stop offset=".81" stop-color="#030309"/><stop offset="1" stop-color="#201b2a"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#49ffd2" stop-opacity=".55"/><stop offset="1" stop-color="#26d3ba" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<path d="M181 .5H11Q.5 .5 .5 11V26Q.5 36.5 11 36.5H181Q191.5 36.5 191.5 26V11Q191.5 .5 181 .5Z" stroke="#956980" fill="url(#ink)"/>
+<path d="M4 6Q6 1 15 1.6H121Q55 2 14 2.9Q7 3 4 6" fill="#ffe3ca" opacity=".52"/>
+<circle cx="18" cy="18.5" r="12" fill="url(#glow)"/>
+<circle cx="18" cy="18.5" r="4.2" fill="#7dffda"/>
+<text x="34" y="24" textLength="145" lengthAdjust="spacingAndGlyphs" font-size="15" font-family="Arial,sans-serif" fill="#fff5ec" font-weight="bold">Open to internships</text>
+</svg>

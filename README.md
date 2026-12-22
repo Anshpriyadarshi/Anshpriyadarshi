@@ -6,7 +6,7 @@ I’m a **B.Tech student in Computer Science and Engineering** and an aspiring s
 
 I like building interfaces that answer practical questions. In CabSense, riders can see why their pickup time was chosen. In ParkPilot, drivers can see which spaces are free before they arrive.
 
-[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/ansh-priyadarshi-868b43427/) [![GitHub](./assets/github.svg)](https://github.com/Anshpriyadarshi) [![Email Ansh](./assets/email.svg)](mailto:ansh.priyadarshi.cg@gmail.com) [![Open to internships](./assets/internships.svg)](mailto:ansh.priyadarshi.cg@gmail.com?subject=Frontend%20internship)
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/ansh-priyadarshi-868b43427/) [![GitHub](./assets/github.svg)](https://github.com/Anshpriyadarshi) [![Email Ansh](./assets/email.svg)](mailto:ansh.priyadarshi.cg@gmail.com) [![Open to internships](./assets/internships.svg)](mailto:ansh.priyadarshi.cg@gmail.com?subject=Frontend%20internship) [![Email Ansh about an internship — animated ink and cursor](./assets/ink.svg)](mailto:ansh.priyadarshi.cg@gmail.com?subject=Frontend%20internship)
 
 <img src="./assets/divider.svg" width="900" alt="">
 
