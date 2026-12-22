@@ -1,4 +1,4 @@
-# Ansh Priyadarshi
+# ![Ansh Priyadarshi — Frontend and Python Developer. Two supercars race past a sunset skyline.](./Skyline-Race.gif)
 
 **Frontend and Python developer** · B.Tech student in Computer Science and Engineering
 
