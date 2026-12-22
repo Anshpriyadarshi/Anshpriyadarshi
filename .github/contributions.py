@@ -57,14 +57,17 @@ def render(stats):
     total = sum(counts)
     first = start.strftime("%-d %b" if start.year == end.year else "%-d %b %Y")
     span = f"{first} – {end:%-d %b %Y}"
-    colors = ["#273655", "#5c76ad", "#998aef", "#ff9278", "#ffd08c"]
+    colors = ["#50304d", "#935a90", "#d07189", "#ff9071", "#ffda98"]
     svg = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 328" role="img"><title>TOTAL GitHub contributions · DATES</title>
-<defs><linearGradient id="bg" x2="1" y2="0.55"><stop stop-color="#111d38"/><stop offset="1" stop-color="#2b203e"/></linearGradient></defs>
-<style>text{font-family:Inter,Arial,sans-serif;fill:#e7eafa} .s{fill:#bec8e2;font-size:15px} .base{stroke:#0e1a32;stroke-width:.45}
+<defs><linearGradient id="bg" x2="1" y2="0.55"><stop stop-color="#251b39"/><stop offset="1" stop-color="#41213b"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#ff815f" stop-opacity=".04"/><stop offset=".55" stop-color="#ffac7b"/><stop offset="1" stop-color="#ff815f" stop-opacity=".04"/></linearGradient></defs>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#fff4e9} .s{fill:#efc7c9;font-size:15px} .base{stroke:#27172f;stroke-width:.45}
 @keyframes up{from{transform:scaleY(.54)}to{transform:scaleY(1)}}
 @media(prefers-reduced-motion:no-preference){.column{animation:up .66s ease-out backwards}}
 </style><rect width="900" height="328" rx="18" fill="url(#bg)"/>
-<text x="33" y="43" font-size="23" font-weight="bold">TOTAL contributions</text>
+<path d="M33 67H867V68H33Z" fill="url(#light)"/>
+<path d="M32 43l9-17h12l-9 17Zm17 0 9-17h6l-9 17Z" fill="#ff936e"/>
+<text x="76" y="43" font-size="23" font-weight="bold">TOTAL contributions</text>
 <text class="s" x="865" y="42" text-anchor="end">DATES</text>'''.replace("TOTAL", f"{total:,}").replace("DATES", span)]
     # Back faces first, then progressively closer rows.
     for d in range(7):

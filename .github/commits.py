@@ -98,49 +98,66 @@ def render(today, total, counts):
 <title id="title">{total:,} public commits · {streak} {unit} in the current streak</title>
 <desc id="desc">Public commits indexed by GitHub, grouped by author date in India time. {recent} in the last 14 days. {summary}.</desc>
 <defs>
- <linearGradient id="header" x1="0" x2="1" y1="0" y2=".25">
-  <stop stop-color="#101d36"/><stop offset=".52" stop-color="#152542"/><stop offset="1" stop-color="#103139"/>
- </linearGradient>
- <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#769bfa"/><stop offset="1" stop-color="#456bd5"/></linearGradient>
- <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#46d6be"/><stop offset="1" stop-color="#109688"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2=".45"><stop stop-color="#201a32"/><stop offset="1" stop-color="#301d36"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#44285e"/><stop offset=".48" stop-color="#ad4e70"/><stop offset=".83" stop-color="#fa8662"/><stop offset="1" stop-color="#ffc67d"/></linearGradient>
+ <linearGradient id="shade"><stop stop-color="#251b39"/><stop offset=".45" stop-color="#341e37"/><stop offset=".58" stop-color="#41213e" stop-opacity=".95"/><stop offset=".77" stop-color="#42203c" stop-opacity="0"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff9d4"/><stop offset="1" stop-color="#ffad5d"/></linearGradient>
+ <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#dc9fd7"/><stop offset="1" stop-color="#98629d"/></linearGradient>
+ <linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#ffcf90"/><stop offset=".95" stop-color="#ff775a"/></linearGradient>
+ <clipPath id="header"><path d="M20 0H876Q896 0 896 20V152H0V20Q0 0 20 0Z"/></clipPath>
+ <g id="coupe">
+  <path fill="currentColor" d="M0-16L30-20L46-27Q66-34 86-20L106-16L118-9L120-3H6L0-8Z"/>
+  <path fill="#201a32" d="M33-19L51-27H65L80-19ZM6-5H117V-2H6ZM31-14L56-15L39-8Z"/>
+  <path fill="#fff8d8" d="M97-16L113-11L105-11Z"/><path d="M0-14H10" stroke="#ff563f" stroke-width="3"/>
+  <path d="M-50-14H0" stroke="#ff8463" stroke-width="1.5" opacity=".6"/>
+  <g fill="#1c1425" stroke="#d3bdd1"><circle cx="20" cy="-8" r="8"/><circle cx="91" cy="-8" r="8"/></g>
+  <g fill="#c7bad3"><circle cx="20" cy="-8" r="4"/><circle cx="91" cy="-8" r="4"/></g>
+ </g>
 </defs>
 <style>
-text{{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;fill:#162942}}
-.frame{{fill:#fbfcfe;stroke:#dce5f0}} .line{{stroke:#dce5f0;stroke-dasharray:4 5}}
-.label{{fill:#cedaea;font-weight:600;font-size:15px;letter-spacing:1.6px}}
-.big{{font-weight:700;letter-spacing:-1.6px;fill:#f8fbff;font-size:50px}}
-.sub{{font-size:15px;fill:#bfcee3}} .caption{{font-size:15px;fill:#566981}}
-.num{{font-weight:600;font-size:16px}} .active{{fill:#08796c}} .zero{{fill:#cdd8e7}}
-@media(prefers-color-scheme:dark){{
- .frame{{fill:#101925;stroke:#29374c}} .line{{stroke:#29374c}} text{{fill:#e6eefb}}
- .caption{{fill:#aebed5}} .active{{fill:#65dfc7}} .zero{{fill:#445269}}
-}}
+text{{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;fill:#fff3e3}}
+.frame{{fill:url(#panel);stroke:#59354e}} .line{{stroke:#65405a;stroke-dasharray:4 5}}
+.label{{fill:#ffd2b6;font-weight:600;font-size:15px;letter-spacing:1.6px}}
+.big{{font-weight:700;letter-spacing:-1.6px;fill:#fff4e9;font-size:50px}}
+.sub{{font-size:15px;fill:#efcbd0}} .caption{{font-size:15px;fill:#dfbdd0}}
+.num{{font-weight:600;font-size:16px}} .active{{fill:#ffbf86}} .zero{{fill:#815a77}}
 @keyframes rise{{from{{transform:scaleY(0)}}to{{transform:scaleY(1)}}}}
-@keyframes trace{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}
+@keyframes race{{from{{transform:translateX(-385px)}}to{{transform:translateX(350px)}}}}
 @media(prefers-reduced-motion:no-preference){{
  .bar{{transform-origin:0 342px;animation:rise .75s cubic-bezier(.2,.7,.25,1) backwards}}
- .trace{{stroke-dasharray:1;animation:trace 1.35s ease-out both}}
+ .far{{animation:race 5s linear -3.27s infinite}}
+ .near{{animation:race 5s cubic-bezier(.55,.28,.5,.9) -2.42s infinite}}
 }}
 </style>
 <rect class="frame" x="1" y="1" width="894" height="410" rx="19"/>
-<path fill="url(#header)" d="M20 0H876Q896 0 896 20V152H0V20Q0 0 20 0"/>
-<path d="M448 26V126" stroke="#fff" stroke-opacity=".16"/>
-<text class="label" x="32" y="38">TOTAL COMMITS</text>
+<g clip-path="url(#header)">
+ <rect width="896" height="152" fill="url(#sky)"/>
+ <g fill="#ffd391"><circle cx="757" cy="77" r="71" opacity=".1"/><circle cx="757" cy="77" r="56" opacity=".22"/><circle cx="757" cy="77" r="44" fill="url(#sun)"/></g>
+ <path d="M640 54H730M680 62H749M779 47H831M789 41H818" stroke="#ffd6aa" stroke-width="1.4" opacity=".58"/>
+ <path d="M565 28h2m68-7h2m-42 26h2m112-33h2m84 3h2m40 6h2m27 11h2" stroke="#fff1ca" stroke-width="2"/>
+ <path fill="#a14a62" d="M530 134V74H620V92H643V69H659V81H681V94H701V83H716V96H733V88H749V101H782V86H797V70H813V93H862V62H896V134Z"/>
+ <path fill="#673353" d="M553 133V65H579V55H599V91H624V75H639V101H661V87H674V61H695V103H715V92H728V108H762V98H778V108H808V72H822V51H843V81H858V62H878V93H896V133Z"/>
+ <path d="M684 62V47M833 55V31M866 65V49" stroke="#673353" stroke-width="2"/>
+ <path fill="#2c1b36" d="M510 135V85H579V96H603V82H628V102H646V93H659V109H690V88H705V107H726V102H744V115H769V105H786V93H798V81H816V104H838V74H857V82H875V50H896V135Z"/>
+ <path stroke="#ffbb85" stroke-width="3" stroke-dasharray="3 6" opacity=".8" d="M616 90v15M624 98v13M679 66v14M690 75v11M697 94v14M733 108v8M804 86v19M811 96v17M827 58v24M836 62v10M844 79v26M852 88v19M882 59v24M889 68v19"/>
+ <rect y="131" width="896" height="21" fill="#21172c"/>
+ <path d="M500 131H896" stroke="#ff9066"/><path d="M490 141H896" stroke="#eaa476" stroke-opacity=".55" stroke-dasharray="18 17"/>
+ <g class="far"><use href="#coupe" transform="translate(736 134) scale(.67)" color="#61d9f3"/></g>
+ <g class="near"><use href="#coupe" transform="translate(627 148) scale(.82)" color="#ff6f34"/></g>
+ <rect width="896" height="152" fill="url(#shade)"/>
+</g>
+<path d="M278 26V126" stroke="#ffc097" stroke-opacity=".32"/>
+<path fill="none" stroke="#ffab78" stroke-width="2" d="M30 32h6m10 0h6m-6 0a5 5 0 1 1-10 0a5 5 0 1 1 10 0"/>
+<text class="label" x="62" y="38">TOTAL COMMITS</text>
 <text class="big" x="30" y="94">{total:,}</text>
 <text class="sub" x="32" y="126">Public repositories · All time</text>
-<g fill="none" stroke="#96baff" stroke-width="3.5" stroke-linecap="round">
- <circle cx="369" cy="76" r="41" fill="#213960" stroke="none"/>
- <path class="trace" pathLength="1" d="M356 96V56M356 86C356 72 382 84 382 65"/>
- <g fill="#213960"><circle cx="356" cy="56" r="5"/><circle cx="356" cy="96" r="5"/><circle cx="382" cy="60" r="5"/></g>
+<g transform="translate(319 32) scale(.45)">
+ <path d="M-4-25C-1-11-18-8-18 6A18 18 0 0 0 18 6C18-2 14-8 10-11Q11-3 6-2Q8-15-4-25Z" fill="#ff8966"/>
+ <path d="M0 21C-10 18-9 10-2 3Q-2 9 1 9L5 4C11 13 7 19 0 21Z" fill="#ffe2a3"/>
 </g>
-<text class="label" x="480" y="38">CURRENT STREAK</text>
-<text class="big" x="478" y="94">{streak:,}<tspan dx="10" font-size="25" letter-spacing="0" fill="#7de9d4">{unit}</tspan></text>
-<text class="sub" x="480" y="126">{dates}</text>
-<g transform="translate(817 76)">
- <circle r="41" fill="#164349"/>
- <path d="M-4-25C-1-11-18-8-18 6A18 18 0 0 0 18 6C18-2 14-8 10-11Q11-3 6-2Q8-15-4-25Z" fill="#79e8d2"/>
- <path d="M0 21C-10 18-9 10-2 3Q-2 9 1 9L5 4C11 13 7 19 0 21Z" fill="#164349"/>
-</g>
+<text class="label" x="340" y="38">CURRENT STREAK</text>
+<text class="big" x="308" y="94">{streak:,}<tspan dx="10" font-size="25" letter-spacing="0" fill="#ffd08a">{unit}</tspan></text>
+<text class="sub" x="310" y="126">{dates}</text>
 <text x="30" y="190" font-size="19" font-weight="700">{recent:,} commit{"s" if recent != 1 else ""} in 14 days</text>
 <text class="caption" x="866" y="189" text-anchor="end">{span(days[0],today)} · IST</text>
 <path class="line" d="M30 236H866 M30 289H866 M30 342H866"/>''']
@@ -150,7 +167,7 @@ text{{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-s
         y = 342-height
         active = first <= day <= last
         accent = " active" if active else ""
-        fill = "mint" if active else "blue"
+        fill = "sunset" if active else "dusk"
         style = f'class="bar" fill="url(#{fill})" style="animation-delay:{i*60}ms"' if n else 'class="zero"'
         svg.append(f'''<g text-anchor="middle">
 <rect {style} x="{x-16}" y="{y}" width="32" height="{height}" rx="{min(5,height/2)}"/>
