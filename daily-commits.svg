@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 412" width="896" height="412" role="img" aria-labelledby="title desc">
 <title id="title">427 public commits · 12 days in the current streak</title>
-<desc id="desc">Public commits indexed by GitHub, grouped by author date in India time. 96 in the last 14 days. 12 Dec 5, 13 Dec 0, 14 Dec 8, 15 Dec 4, 16 Dec 5, 17 Dec 5, 18 Dec 18, 19 Dec 4, 20 Dec 1, 21 Dec 2, 22 Dec 29, 23 Dec 11, 24 Dec 2, 25 Dec 2.</desc>
+<desc id="desc">Public commits indexed by GitHub, grouped by author date in India time. 91 in the last 14 days. 13 Dec 0, 14 Dec 8, 15 Dec 4, 16 Dec 5, 17 Dec 5, 18 Dec 18, 19 Dec 4, 20 Dec 1, 21 Dec 2, 22 Dec 29, 23 Dec 11, 24 Dec 2, 25 Dec 2, 26 Dec 0.</desc>
 <defs>
  <linearGradient id="panel" x2="1" y2=".45"><stop stop-color="#201a32"/><stop offset="1" stop-color="#301d36"/></linearGradient>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#44285e"/><stop offset=".48" stop-color="#ad4e70"/><stop offset=".83" stop-color="#fa8662"/><stop offset="1" stop-color="#ffc67d"/></linearGradient>
@@ -62,91 +62,91 @@ text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-se
 <text class="label" x="340" y="38">CURRENT STREAK</text>
 <text class="big" x="308" y="94">12<tspan dx="10" font-size="25" letter-spacing="0" fill="#ffd08a">days</tspan></text>
 <text class="sub" x="310" y="126">14 Dec – 25 Dec 2026</text>
-<text x="30" y="190" font-size="19" font-weight="700">96 commits in 14 days</text>
-<text class="caption" x="866" y="189" text-anchor="end">12 Dec – 25 Dec 2026 · IST</text>
+<text x="30" y="190" font-size="19" font-weight="700">91 commits in 14 days</text>
+<text class="caption" x="866" y="189" text-anchor="end">13 Dec – 26 Dec 2026 · IST</text>
 <path class="line" d="M30 236H866 M30 289H866 M30 342H866"/>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#dusk)" style="animation-delay:0ms" x="42" y="324" width="32" height="18" rx="5"/>
-<text class="num" x="58" y="314">5</text>
-<text class="caption" x="58" y="367">Sat</text>
-<text class="num" x="58" y="390">12</text>
+<rect class="zero" x="42" y="339" width="32" height="3" rx="1.5"/>
+<text class="num" x="58" y="329">0</text>
+<text class="caption" x="58" y="367">Sun</text>
+<text class="num" x="58" y="390">13</text>
 </g>
 <g text-anchor="middle">
-<rect class="zero" x="102" y="339" width="32" height="3" rx="1.5"/>
-<text class="num" x="118" y="329">0</text>
-<text class="caption" x="118" y="367">Sun</text>
-<text class="num" x="118" y="390">13</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:60ms" x="102" y="313" width="32" height="29" rx="5"/>
+<text class="num active" x="118" y="303">8</text>
+<text class="caption" x="118" y="367">Mon</text>
+<text class="num active" x="118" y="390">14</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:120ms" x="162" y="313" width="32" height="29" rx="5"/>
-<text class="num active" x="178" y="303">8</text>
-<text class="caption" x="178" y="367">Mon</text>
-<text class="num active" x="178" y="390">14</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:120ms" x="162" y="327" width="32" height="15" rx="5"/>
+<text class="num active" x="178" y="317">4</text>
+<text class="caption" x="178" y="367">Tue</text>
+<text class="num active" x="178" y="390">15</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:180ms" x="222" y="327" width="32" height="15" rx="5"/>
-<text class="num active" x="238" y="317">4</text>
-<text class="caption" x="238" y="367">Tue</text>
-<text class="num active" x="238" y="390">15</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:180ms" x="222" y="324" width="32" height="18" rx="5"/>
+<text class="num active" x="238" y="314">5</text>
+<text class="caption" x="238" y="367">Wed</text>
+<text class="num active" x="238" y="390">16</text>
 </g>
 <g text-anchor="middle">
 <rect class="bar" fill="url(#sunset)" style="animation-delay:240ms" x="282" y="324" width="32" height="18" rx="5"/>
 <text class="num active" x="298" y="314">5</text>
-<text class="caption" x="298" y="367">Wed</text>
-<text class="num active" x="298" y="390">16</text>
+<text class="caption" x="298" y="367">Thu</text>
+<text class="num active" x="298" y="390">17</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:300ms" x="342" y="324" width="32" height="18" rx="5"/>
-<text class="num active" x="358" y="314">5</text>
-<text class="caption" x="358" y="367">Thu</text>
-<text class="num active" x="358" y="390">17</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:300ms" x="342" y="276" width="32" height="66" rx="5"/>
+<text class="num active" x="358" y="266">18</text>
+<text class="caption" x="358" y="367">Fri</text>
+<text class="num active" x="358" y="390">18</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:360ms" x="402" y="276" width="32" height="66" rx="5"/>
-<text class="num active" x="418" y="266">18</text>
-<text class="caption" x="418" y="367">Fri</text>
-<text class="num active" x="418" y="390">18</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:360ms" x="402" y="327" width="32" height="15" rx="5"/>
+<text class="num active" x="418" y="317">4</text>
+<text class="caption" x="418" y="367">Sat</text>
+<text class="num active" x="418" y="390">19</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:420ms" x="462" y="327" width="32" height="15" rx="5"/>
-<text class="num active" x="478" y="317">4</text>
-<text class="caption" x="478" y="367">Sat</text>
-<text class="num active" x="478" y="390">19</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:420ms" x="462" y="337" width="32" height="5" rx="2.5"/>
+<text class="num active" x="478" y="327">1</text>
+<text class="caption" x="478" y="367">Sun</text>
+<text class="num active" x="478" y="390">20</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:480ms" x="522" y="337" width="32" height="5" rx="2.5"/>
-<text class="num active" x="538" y="327">1</text>
-<text class="caption" x="538" y="367">Sun</text>
-<text class="num active" x="538" y="390">20</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:480ms" x="522" y="335" width="32" height="7" rx="3.5"/>
+<text class="num active" x="538" y="325">2</text>
+<text class="caption" x="538" y="367">Mon</text>
+<text class="num active" x="538" y="390">21</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:540ms" x="582" y="335" width="32" height="7" rx="3.5"/>
-<text class="num active" x="598" y="325">2</text>
-<text class="caption" x="598" y="367">Mon</text>
-<text class="num active" x="598" y="390">21</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:540ms" x="582" y="236" width="32" height="106" rx="5"/>
+<text class="num active" x="598" y="226">29</text>
+<text class="caption" x="598" y="367">Tue</text>
+<text class="num active" x="598" y="390">22</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:600ms" x="642" y="236" width="32" height="106" rx="5"/>
-<text class="num active" x="658" y="226">29</text>
-<text class="caption" x="658" y="367">Tue</text>
-<text class="num active" x="658" y="390">22</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:600ms" x="642" y="302" width="32" height="40" rx="5"/>
+<text class="num active" x="658" y="292">11</text>
+<text class="caption" x="658" y="367">Wed</text>
+<text class="num active" x="658" y="390">23</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:660ms" x="702" y="302" width="32" height="40" rx="5"/>
-<text class="num active" x="718" y="292">11</text>
-<text class="caption" x="718" y="367">Wed</text>
-<text class="num active" x="718" y="390">23</text>
+<rect class="bar" fill="url(#sunset)" style="animation-delay:660ms" x="702" y="335" width="32" height="7" rx="3.5"/>
+<text class="num active" x="718" y="325">2</text>
+<text class="caption" x="718" y="367">Thu</text>
+<text class="num active" x="718" y="390">24</text>
 </g>
 <g text-anchor="middle">
 <rect class="bar" fill="url(#sunset)" style="animation-delay:720ms" x="762" y="335" width="32" height="7" rx="3.5"/>
 <text class="num active" x="778" y="325">2</text>
-<text class="caption" x="778" y="367">Thu</text>
-<text class="num active" x="778" y="390">24</text>
+<text class="caption" x="778" y="367">Fri</text>
+<text class="num active" x="778" y="390">25</text>
 </g>
 <g text-anchor="middle">
-<rect class="bar" fill="url(#sunset)" style="animation-delay:780ms" x="822" y="335" width="32" height="7" rx="3.5"/>
-<text class="num active" x="838" y="325">2</text>
-<text class="caption" x="838" y="367">Fri</text>
-<text class="num active" x="838" y="390">25</text>
+<rect class="zero" x="822" y="339" width="32" height="3" rx="1.5"/>
+<text class="num" x="838" y="329">0</text>
+<text class="caption" x="838" y="367">Sat</text>
+<text class="num" x="838" y="390">26</text>
 </g>
 </svg>
